@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#parent{
+    height: 100vh;
+    width: full;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(250, 242, 242);
+}
+#main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 35px;
+}
+#game{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 10px;
+    column-gap: 10px;
+}
+.cell{
+    height: 100px;
+    width: 100px;
+    border: 1px solid rgba(255, 0, 43, 0.233);
+    border-radius: 15px;
+    background-color: #fafafa;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    box-shadow: 1px 1px 5px rgb(120, 118, 118);
+}
+button{
+    height: 45px;
+    width: fit-content;
+    padding: 10px;
+    background-color: rgb(201, 1, 74);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 1px 1px 5px rgb(120, 118, 118);
+}
